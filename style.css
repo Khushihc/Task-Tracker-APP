@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+.container {
+    width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2 { margin: 0 0 12px 0; }
+.form-box input, .form-box button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.form-box button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.task {
+    background: blue;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+.task small { color: #666; }
+
+.task .actions {
+    margin-top: 8px;
+}
+
+.task button {
+    padding: 6px 8px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-delete { background: #e74c3c; color: white; }
